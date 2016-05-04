@@ -27,9 +27,10 @@ _Signs of Illness:_
 General signs to look for are puffed-up feathers, closed eyes or eyes are pinched, lethargic, not paying attention to your presence, moving slowly (very easy to catch). First things to check when you see this are air flow (cold in cage?), water bottle (sipper not clogged?), food available. 
 
 Also, always pay attention to: 
-_The beak:_ normal shape and color, clean?
-_Legs/feet:_ distributing weight well over both feet, no discolouring or blood (if there's blood, it's usually also on the perch), leg ring is not too tight, thumb-toe is not caught in leg ring
-_Feces:_ not too wet, normal amount (no feces means obstipation, a lot is often one of the signs of diarrhoea)
+
+**The beak:** normal shape and color, clean?
+**Legs/feet:** distributing weight well over both feet, no discolouring or blood (if there's blood, it's usually also on the perch), leg ring is not too tight, thumb-toe is not caught in leg ring
+**Feces:** not too wet, normal amount (no feces means obstipation, a lot is often one of the signs of diarrhoea)
 
 If you have any doubts: ask Dawit or an experienced lab member for advice.
 
