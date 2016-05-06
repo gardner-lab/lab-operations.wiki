@@ -19,7 +19,7 @@ These are the resources available in daily operations and a list of useful avail
     * The **Nano-Z** allows measuring the (complex) impedance of an array of electrodes simultaneously.
 * Electrophysiology
     * **Intan evaluation board and amplifiers**: Intan technologies' (http://intantech.com/) evaluation system is used for recording electrophysiology data together with external digital and analog signals (mostly microphone). 
-
+    * **Tucker-Davis Technologies (TDT) amplifiers**: These DSPs have a custom programming language.  Jeff has used them extensively for sound processing and syllable detection.  During stimulation experiments, Ben found that they are much better than the Intan amplifiers at settling to baseline quickly and consistently, allowing measurements of neural response a couple of microseconds after a pulse rather than 5-8 microseconds.  But for pure recording experiments, they may be overkill, are more expensive than the Intan amps, somewhat finnicky to work with, and their headstages are a little heavier than Intan's.
 
 
 
