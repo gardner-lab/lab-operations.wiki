@@ -13,11 +13,10 @@ These are the resources available in daily operations and a list of useful avail
     * Staining 
     * Viruses
     * Transgenic animals
-
+* Imaging
 * Electrochemical testing
     * The **Gamry potentiostat** allows measuring the electrochemical impedance spectrum (EIS), cyclic voltammetry (CV) and other measurements required in characterization of recording and stimulating electrodes. The Gamry is also used to coat electrodes with iridium oxide (IrOx).
     * The **Nano-Z** allows measuring the (complex) impedance of an array of electrodes simultaneously.
-
 * Electrophysiology
     * **Intan evaluation board and amplifiers**: Intan technologies' (http://intantech.com/) evaluation system is used for recording electrophysiology data together with external digital and analog signals (mostly microphone). 
 
