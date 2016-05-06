@@ -6,6 +6,7 @@ These are the resources available in daily operations and a list of useful avail
     * **Physics department machine emporium** is at the basement of 5 Cummington mall. 
 * **Electronics design**: BU has an electronics design facility (http://edf.bu.edu/). 
 * Microscopes
+* Our **3D printer** lives on the 7th floor
 
 ## Useful lab techniques
 * Cellular level assays
