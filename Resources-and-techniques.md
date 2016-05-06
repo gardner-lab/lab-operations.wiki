@@ -5,6 +5,22 @@ These are the resources available in daily operations and a list of useful avail
     * **Biology department machine shop** is at the basement of 3 Cummington mall. This is a small place but well equipped. As department affiliates we pay for materials but not for work. It's possible to design manufacturing projects, ask for holes to be drilled and get advices and sometimes exactly the screw you are looking for. 
     * **Physics department machine emporium** is at the basement of 5 Cummington mall. 
 * Electronics design
+* Microscopes
+
+## Useful lab techniques
+Staining 
+Viruses
+Transgenic animals
+
+* Electrochemical testing
+    * The Gamry potentiostat allows measuring the electrochemical impedance spectrum (EIS), cyclic voltammetry (CV) and other measurements required in characterization of recording and stimulating electrodes. The Gamry is also used to coat electrodes with iridium oxide (IrOx).
+    * The Nano-Z allows measuring the (complex) impedance of an array of electrodes simultaneously.
+
+* Electrophysiology
+    * Intan evaluation board and amplifiers: Intan technologies' (http://intantech.com/) evaluation system is used for recording electrophysiology data together with external digital and analog signals (mostly microphone). 
+
+
+
 
 
  
