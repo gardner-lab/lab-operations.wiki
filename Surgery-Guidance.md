@@ -18,22 +18,4 @@ It is your responsibility to check on the bird twice a day for three days (inclu
 
 **General Tips**
 
-_Water bottles:_ Water bottles should be filled all the way, to ensure a proper seal. Some water bottles include plastic floaters to make water level more visible.
-
-_Seed:_ Zebra finches de-husk their seeds, and the husk often fall back in the seed cup. Therefore, a cup might look full to you, but there might be nothing to eat for the bird and it might starve. Therefore, once every ~1-3 days (depending on the seed cup size & number of birds in the cage) blow over the cup above a trash can to remove husks, or throw away the top ~1 cm of seeds.
-
-_Signs of Illness:_ 
-
-General signs to look for are puffed-up feathers, closed eyes or eyes are pinched, lethargic, not paying attention to your presence, moving slowly (very easy to catch). First things to check when you see this are air flow (cold in cage?), water bottle (sipper not clogged?), food available. 
-
-Also, always pay attention to: 
-
-**The beak:** normal shape and color, clean?
-**Legs/feet:** distributing weight well over both feet, no discolouring or blood (if there's blood, it's usually also on the perch), leg ring is not too tight, thumb-toe is not caught in leg ring
-**Feces:** not too wet, normal amount (no feces means obstipation, a lot is often one of the signs of diarrhoea)
-
-If you have any doubts: ask Dawit or an experienced lab member for advice.
-
-**Bird Care in the lab**
-
-As long as you have bird(s) in the lab or recording room, you are the one responsible for their care. This includes checking on your birds twice daily for general signs of good health, and making sure the birds have ad libitum access to food, water, grit, cuttle bone and the cage is clean and has a perch. Also check the temperature, humidity and lights (try to notice if the lights are on or off at a weird hour; they should be on between 7.30 am and 9.30 pm). If the birds don't need any specific care (such as post-operative), you can ask Dawit if he and/or the aviary personnel can check on your birds in the weekends and holidays. Upon your return to the lab, always double-check what they wrote when they signed off your health charts, and communicate well about when you need them to take over your bird care.
+See "Bird Care" for tips on how to feed and take care of the birds
