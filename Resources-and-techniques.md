@@ -8,9 +8,10 @@ These are the resources available in daily operations and a list of useful avail
 * Microscopes
 
 ## Useful lab techniques
-Staining 
-Viruses
-Transgenic animals
+* Cellular level assays
+    * Staining 
+    * Viruses
+    * Transgenic animals
 
 * Electrochemical testing
     * The Gamry potentiostat allows measuring the electrochemical impedance spectrum (EIS), cyclic voltammetry (CV) and other measurements required in characterization of recording and stimulating electrodes. The Gamry is also used to coat electrodes with iridium oxide (IrOx).
