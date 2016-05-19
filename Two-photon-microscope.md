@@ -8,9 +8,15 @@ A few components of the two photon microscope are fragile, and care must be used
 
 Below are relevant components that will be referred to throughout the instructions:
 
+## Laser control
+
 ![Laser control](https://github.com/gardner-lab/lab-operations/blob/master/images/laser.jpg)
 
+## Front of rack
+
 ![Front of rack](https://github.com/gardner-lab/lab-operations/blob/master/images/front.png)
+
+## Back of rack
 
 ![Back of rack](https://github.com/gardner-lab/lab-operations/blob/master/images/back.png)
 
@@ -22,18 +28,24 @@ Below are relevant components that will be referred to throughout the instructio
 4. The National Instruments PXI box should already be on. If not, turn it on.
 5. Power on the the Sutter resonant controller, the Sutter manipulator controller, the Thorlabs shutter control, the Conoptics beam controller, the Thorlabs piezo controller, the Hamamatsu power supply (the yellow button **must** be off before powering on), and the two-photon mirror controller.
 6. Power on the computer. Be sure the NI box is on before the computer and remains on the whole time the computer is on. It will not be recognized if powered on after the computer.
-
-(More detail needed.)
+7. Open the main laser shutter (put on your eye protection before this step). From the laser controller, click the button that corresponds with setup and use the up / down buttons to toggle the shutter open.
+8. Mode lock the laser. *(TODO: add more details)*
+9. Once the computer has booted, open Matlab and type `scanimage` to launch the two photon software.
 
 *In progress.*
 
 # Usage
 
+1. If the "Shutter Enabled" light on the Thorlabs shutter control is illuminated, disable the secondary shutter by clicking the button labeled "enable" on the Thorlabs shutter control until the "Shutter Enabled" light turns off.
+2. Switch the two-photon mirror control to the "WF" mode, and turn on the single-photon light source.
+3. Select an appropriate filter cube and use the eyepieces to find and focus on the sample.
+4. Turn off the single-photon light source and switch the two-photon mirror control to the "2P" mode.
+5. Close the curtain or enclosure.
+6. Enable the secondary shutter by clicking the button labeled "enable" on the Thorlabs shutter control. This allows `scanimage` to control the shutter.
+
 *In progress.*
 
 # Powering off
-
-*Add more detail about electronics.*
 
 1. Close the main laser shutter.
 1. Power off the computer. Be sure it fully shuts down before continuing.
