@@ -53,3 +53,7 @@ Below are relevant components that will be referred to throughout the instructio
 3. Slowly turn down the laser power to 0.2 watts. Once the laser power reaches this power level, press the power button to turn off the laser. Remember to remove the laser warning sign from the door.
 4. Close the nitrogen tank using the tank value and the small black value coming out of the regulator.
 5. If you used a water objective, drying the water objective by moving lens paper over the objective slowly. Do not push the paper directly against the objective, but instead hold it taut across the tip of the objective. Do not reuse the same portion of the paper multiple times.
+
+# Imaging options
+
+Currently, we have a 20x water-immersion objective to use for imaging.
