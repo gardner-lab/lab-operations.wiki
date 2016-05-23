@@ -37,9 +37,9 @@ Below are relevant components that will be referred to throughout the instructio
 # Usage
 
 1. If the "Shutter Enabled" light on the Thorlabs shutter control is illuminated, disable the secondary shutter by clicking the button labeled "enable" on the Thorlabs shutter control until the "Shutter Enabled" light turns off.
-2. Switch the two-photon mirror control to the "WF" mode, and turn on the single-photon light source.
+2. Switch the two-photon mirror control to the "WF" mode, and turn on the fluorescence light source.
 3. Select an appropriate filter cube and use the eyepieces to find and focus on the sample.
-4. Turn off the single-photon light source and switch the two-photon mirror control to the "2P" mode.
+4. Turn off the fluorescence light source and switch the two-photon mirror control to the "2P" mode.
 5. Close the curtain or enclosure.
 6. Enable the secondary shutter by clicking the button labeled "enable" on the Thorlabs shutter control. This allows `scanimage` to control the shutter.
 
