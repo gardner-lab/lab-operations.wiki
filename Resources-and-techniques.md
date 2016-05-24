@@ -22,6 +22,14 @@ These are the resources available in daily operations and a list of useful avail
     * **Tucker-Davis Technologies (TDT) amplifiers**: These DSPs have a custom programming language that actually turns out to be simple and robust, and a Matlab USB interface that is a little buggy (see Ben's "plexme" stimulation-response suite for a trivial example of TDT-Matlab data acquisition with almost no processing).  Jeff has used them extensively for sound processing and syllable detection.  During stimulation experiments, Ben found that they are much better than the Intan amplifiers at settling to baseline quickly and consistently, allowing measurements of neural response a couple of milliseconds after a pulse rather than as much as 5-8 milliseconds.  But for pure recording experiments, they may be overkill, are more expensive than the Intan amps, somewhat finnicky to work with, and their headstages are a little heavier than Intan's--the lightest are around 1g, vs. 0.75g, for 16-channel ones.
 
 
+* Song clustering
 
+  * Install following packages from https://github.com/jmarkow
+  * ephys
+  * markolab
+  * zftftb
+  * robofinch
+
+  Add appropriate things to path...
 
  
