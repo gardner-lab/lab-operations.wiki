@@ -30,14 +30,14 @@ These are the resources available in daily operations and a list of useful avail
   * zftftb
   * robofinch
 
-  Add appropriate things to path.
+  Add everything to matlab path (startup.m?  or with pathtool etc.)
 
   The entry point is zftftb_song_clust.m
 
   * Choose to show wav files, and select one.
   * Create a new project.  In fact, delete syllable_data/ and *_MANUALCLUST/ if they exist
   * Scroll around until you find a song.  Ask someone what a song looks like.
-  * Double-click selects the song rectangle
+  * Double-clicking selects the song rectangle
   * Continue.
   * Eventually it will ask you to cluster stuff.  Ask someone what the correct cluster looks like!
   * Tell the cluster-chooser interface that you just defined cluster 2.  Given the standard matlab plot colours, I am guessing it'll be red.  If it's blue, then it's probably cluster 1.
