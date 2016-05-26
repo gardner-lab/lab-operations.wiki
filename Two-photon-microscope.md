@@ -10,15 +10,15 @@ Below are relevant components that will be referred to throughout the instructio
 
 ## Laser control
 
-![Laser control](https://github.com/gardner-lab/lab-operations/blob/master/images/laser.jpg)
+![Laser control](https://github.com/gardner-lab/lab-operations/blob/master/images/two-photon/laser.jpg)
 
 ## Front of rack
 
-![Front of rack](https://github.com/gardner-lab/lab-operations/blob/master/images/front.png)
+![Front of rack](https://github.com/gardner-lab/lab-operations/blob/master/images/two-photon/front.png)
 
 ## Back of rack
 
-![Back of rack](https://github.com/gardner-lab/lab-operations/blob/master/images/back.png)
+![Back of rack](https://github.com/gardner-lab/lab-operations/blob/master/images/two-photon/back.png)
 
 # Powering on
 
