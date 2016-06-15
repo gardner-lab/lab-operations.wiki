@@ -24,25 +24,10 @@ These are the resources available in daily operations and a list of useful avail
 
 * Song clustering
 
-  Install following packages from https://github.com/jmarkow
-  * ephys
-  * markolab
+  Install following package from https://github.com/jmarkow
   * zftftb
-  * robofinch
 
-  Add everything to matlab path (startup.m?  or with pathtool etc.)
+  Look in https://github.com/jmarkow/zftftb/blob/master/docs/installation.rst for installation instructions -- zftftb_install.m will pull in the rest of what's needed.
 
-  The entry point is zftftb_song_clust.m
+  * Jeff made a great tutorial: https://github.com/jmarkow/zftftb/blob/master/docs/usage.rst
 
-  * Choose to show wav files, and select one.
-  * Create a new project.  In fact, delete syllable_data/ and *_MANUALCLUST/ if they exist
-  * Scroll around until you find a song.  Ask someone what a song looks like.
-  * Double-clicking selects the song rectangle
-  * Continue.
-  * Eventually it will ask you to cluster stuff.  Ask someone what the correct cluster looks like!
-  * Tell the cluster-chooser interface that you just defined cluster 2.  Given the standard matlab plot colours, I am guessing it'll be red.  If it's blue, then it's probably cluster 1.
-  * Press <enter> to be done with the point selection
-  * Let it run.
-  * Pray.
-
- 
