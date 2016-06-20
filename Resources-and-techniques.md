@@ -31,3 +31,12 @@ These are the resources available in daily operations and a list of useful avail
 
   * Jeff made a great tutorial: https://github.com/jmarkow/zftftb/blob/master/docs/usage.rst
 
+### Using the 7th floor soldering iron
+
+![the soldering iron](./images/how_to_use_the_soldering_iron.jpg)
+
+Above: the soldering iron. To turn this soldering iron on, flip on the switch in the back,
+then you must hold your fingers on both buttons circled in orange. Pressing each
+individually after the soldering iron has been turned on will change the set temperature
+to the value depicted to the right of the button.
+
