@@ -33,7 +33,7 @@ These are the resources available in daily operations and a list of useful avail
 
 ### Using the 7th floor soldering iron
 
-![the soldering iron](./images/how_to_use_the_soldering_iron.jpg)
+![the soldering iron](./images/how_to_use_the_soldering_iron.jpg =400x)
 
 Above: the soldering iron. To turn this soldering iron on, flip on the switch in the back,
 then you must hold your fingers on both buttons circled in orange. Pressing each
