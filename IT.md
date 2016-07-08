@@ -32,3 +32,5 @@ All other jacks and ports should be 100 Mbit/sec, if they are connected at all (
 Until 2016-07-07 many of them were misconfigured as 10 Mbit/sec, but this should all be resolved.
 
 If you need fast networking, please make sure you're running off one of the above ports.  It's okay to daisychain a gigabit switch off one of those ports if you need more gigabit ports (in fact, we kind of have to do this, given how many computers we have), but we really should be documenting that here, because it can cause network errors if we get carried away.
+
+If you still don't see the networking performance that you expect, please talk to Ben.
