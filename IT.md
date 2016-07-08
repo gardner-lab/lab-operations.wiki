@@ -1,0 +1,30 @@
+# Lab Network
+
+Here is a complete list of the gigabit ethernet jacks.  "LL" is the lower left port in a jack, where the orientation is determined by the label (jacks are all mounted sideways--the cables would normally point "down").
+
+- 402 488-009-LL
+- 402 488-009-LR
+- 403 488-008-LL
+- 405 488-004-LR
+- 416A 488-120-LR
+- 420 488-099-LL
+- 420 488-100-LL
+- 420 488-100-LR
+- 420A 488-101-LL
+- 420A 488-101-LR
+- 420A 488-102-LL
+- 421 488-106-LL
+- 421 488-106-LR
+- 421 488-106-UR
+- 424 488-091-LL
+- 424 488-091-LR
+- 424 488-092-LL
+- 424 488-094-LL
+- 424 488-096-LL
+- 432 488-066-LR
+- 432 488-067-LR
+- 432 488-069-LL
+- 432 488-069-LR
+
+
+All other jacks and ports should be 100 Mbit/sec.  Until 2016-07-07 many of them were misconfigured as 10 Mbit/sec, but this should all be resolved.  If you need fast networking, please make sure you're running off one of the above ports.
