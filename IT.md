@@ -1,6 +1,6 @@
 # Lab Network
 
-Here is a complete list of the gigabit ethernet jacks.  "LL" is the lower left port in a jack, where the orientation is determined by the label (our jacks are all mounted sideways--the ethernet cables would normally emerge downward), and "LR" is the lower right port.
+Here is a complete list of the gigabit ethernet jacks.  This lists the room number, and the jack number (printed label on the "top" of the jack).  Each jack has 4 ports.  "LL" is the lower left port in a jack, where the orientation is determined by the label (our jacks are all mounted sideways--the ethernet cables would normally emerge downward), and "LR" is the lower right port.
 
 - 402 488-009-LL
 - 402 488-009-LR
@@ -27,4 +27,4 @@ Here is a complete list of the gigabit ethernet jacks.  "LL" is the lower left p
 - 432 488-069-LR
 
 
-All other jacks and ports should be 100 Mbit/sec.  Until 2016-07-07 many of them were misconfigured as 10 Mbit/sec, but this should all be resolved.  If you need fast networking, please make sure you're running off one of the above ports.
+All other jacks and ports should be 100 Mbit/sec.  Until 2016-07-07 many of them were misconfigured as 10 Mbit/sec, but this should all be resolved.  If you need fast networking, please make sure you're running off one of the above ports.  It's okay to daisychain a gigabit switch off one of those ports if you need more gigabit ports (in fact, we kind of have to do this, given how many computers we have), but we really should be documenting that here, because it can cause network errors if we get carried away.
