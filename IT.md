@@ -1,6 +1,6 @@
 # Lab Network
 
-Here is a complete list of the gigabit ethernet jacks.  "LL" is the lower left port in a jack, where the orientation is determined by the label (jacks are all mounted sideways--the cables would normally point "down").
+Here is a complete list of the gigabit ethernet jacks.  "LL" is the lower left port in a jack, where the orientation is determined by the label (our jacks are all mounted sideways--the ethernet cables would normally emerge downward), and "LR" is the lower right port.
 
 - 402 488-009-LL
 - 402 488-009-LR
