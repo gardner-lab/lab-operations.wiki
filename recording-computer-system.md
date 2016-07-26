@@ -18,7 +18,7 @@ on this computer.
   boom recorder.
 - When started, boom recorder will automatically start recording if the `auto`
   checkbox is checked. By default it is a good idea to keep this checked.
-- <span style="color: rgb(170,50,20);">**TURN OFF BOOM RECORDER WHEN SOCIALIZING BIRDS.**</span> It is important to adhere
+- **TURN OFF BOOM RECORDER WHEN SOCIALIZING BIRDS.** It is important to adhere
   to this guideline because noise from other birds will pollute the song
   recordings and render those files basically useless.
 - To turn off Boom Recorder, uncheck the `auto` checkbox and hit the `stop`
