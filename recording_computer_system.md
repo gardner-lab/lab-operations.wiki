@@ -1,0 +1,62 @@
+# Recording Computer File System and Audio Recording System
+
+In the Gardner Lab, there is a side-room where we house all of our birds for
+song recording or recovery immediately after a surgery.
+
+Connected to this room, there is a computer (called Recording-Computer-2.local on
+the local network) that runs audio-recording software called boom recorder. This
+software is connected to one microphone for each container, and in total, there
+are 28 containers. Boom recorder saves its recordings into a specific directory
+on this computer.
+
+## Notes about Boom Recorder
+
+- Boom recorder saves audio recordings in ~6 minute long chunks. Each file is
+  associated with one of the 28 containers that house the birds. You can find the
+  channel number corresponding to each bird written on its container.
+- Occasionally boom recorder will unexpectedly quit. The solution is to restart
+  boom recorder.
+- When started, boom recorder will automatically start recording if the `auto`
+  checkbox is checked. By default it is a good idea to keep this checked.
+- **TURN OFF BOOM RECORDER WHEN SOCIALIZING BIRDS.** It is important to adhere
+  to this guideline because noise from other birds will pollute the song
+  recordings and render those files basically useless.
+- To turn off Boom Recorder, uncheck the `auto` checkbox and hit the `stop`
+  button.
+- The audio files are named like so:
+  `channel_[channel_number].[date]-f[channel_number].wav`
+
+## Folder Structure
+
+### Hard Disks
+
+There are a few hard disks connected to this computer:
+
+- Macintosh HD
+  - Not used for audio recording purposes
+- /Volumes/raid1/recording
+  - This disk is where audio files are processed into smaller segments of sound
+    that only contain sounds in them
+- disk2/recordingbase
+  - Used to store the files that boom recorder saves. In general, these are
+    considered the raw files.
+
+
+## Audio File Processing System
+
+The audio file processing system is complicated. It relies on files located in
+two hard drives, where files from one drive are transferred to the second by one
+program, then another program checks the second drive for the newly transferred
+files and checks it for sound, and then it sorts any 40 second snippets of sound
+from the raw files into directories names based on their channel.
+
+### Transfer files program
+
+The program used for transferring files from the base hard disk to the
+'processing' hard disk is found where the raw audio files are saved:
+
+- `/Volumes/disk2/recordingbase/rcopy`
+  - To run this script, open a new terminal window and type
+    `/Volumes/disk2/recordingbase/rcopy` and hit `enter`
+
+This program checks to make sure there is enough space on the second drive and starts to move the most recent files
