@@ -35,10 +35,11 @@ because you are screening birds, _please_ delete the songs after you are done
 assesing song viability.
 
 To delete songs, let's say from a bird in box 13, you go to:
+
 - `/Volumes/raid1/recording/13-WAV` and delete all audio files created during the
-screening period (each file has its date in the name so you can use this).
+  screening period (each file has its date in the name so you can use this).
 - `/Volumes/raid1/recording/13-IMG` and delete all image files created during the
-screening period
+  screening period
 
 If you are using the audio data for another reason, it is good practice to
 transfer the data to the machine you store your experimental data on.
@@ -57,7 +58,6 @@ There are a few hard disks connected to this computer:
 - `/Volumes/disk2/recordingbase`
   - Used to store the files that boom recorder saves. In general, these are
     considered the raw files.
-
 
 ## Audio File Processing System
 
