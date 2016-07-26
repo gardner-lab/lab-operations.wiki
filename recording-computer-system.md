@@ -44,6 +44,11 @@ To delete songs, let's say from a bird in box 13, you go to:
 If you are using the audio data for another reason, it is good practice to
 transfer the data to the machine you store your experimental data on.
 
+A useful automatic system has previously been developed in the lab, and can be
+found [in the laby repositorty](http://github.com/gardner-lab/labpy). Please
+read the [README](http://github.com/gardner-lab/labpy/blob/master/README.md) for more
+information.
+
 ## Folder Structure
 
 ### Hard Disks
