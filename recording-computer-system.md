@@ -3,10 +3,10 @@
 In the Gardner Lab, there is a side-room where we house all of our birds for
 song recording or recovery immediately after a surgery.
 
-Connected to this room, there is a computer (called Recording-Computer-2.local on
-the local network) that runs audio-recording software called boom recorder. This
-software is connected to one microphone for each container, and in total, there
-are 28 containers. Boom recorder saves its recordings into a specific directory
+Connected to this room, there is a computer (called Recording-Computer-2.local
+on the local network) that runs audio-recording software called boom recorder.
+This software is connected to one microphone for each container, and in total,
+ther eare 28 containers. Boom recorder saves its recordings into a specific directory
 on this computer.
 
 ## Notes about Boom Recorder
@@ -60,3 +60,13 @@ The program used for transferring files from the base hard disk to the
     `/Volumes/disk2/recordingbase/rcopy` and hit `enter`
 
 This program checks to make sure there is enough space on the second drive and starts to move the most recent files
+from `recordingbase` to `/Volumes/raid1/recording`. Then another program takes over:
+
+### Process files program
+
+The program used for processing files from the `recording` folder is a matlab script called `rloop.m`.
+This script can only be run from `MATLAB_R2009` (the oldest running matlab on Recording Computer 2).
+If you try to run the script in `MATLAB_R2011`, it will crash. If you try to run matlab from the terminal,
+eventually the script will run out of memory and crash. The safest way to run this script is to open
+the GUI interface to `MATLAB_R2009`, make sure your workspace is `/Volumes/raid1/recording`, and
+run the script (just type `rloop` into the command window).
