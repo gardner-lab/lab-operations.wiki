@@ -11,7 +11,7 @@ Recommended dosage at 1mg/1ml is 40μl.
 |Required dosage|0.5|mg/kg|
 | |0.0005|mg/g|
 |Bird's weight|12|g|
-|Dose|0.006mg|
+|Dose|0.006|mg|
 |Concentration (Eloxiject)|5|mg/ml|
 |Dilution|0.01||
 |Diluted solution|0.05|mg/ml|
@@ -24,7 +24,7 @@ Recommended dosage at 1mg/1ml is 40μl.
 |Required dosage|0.5|mg/kg|
 | |0.0005|mg/g|
 |Bird's weight|12|g|
-|Dose|0.006mg|
+|Dose|0.006|mg|
 |Concentration (Metacam)|0.5|mg/ml|
 |Dilution|0.01||
 |Diluted solution|0.005|mg/ml|
