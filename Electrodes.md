@@ -23,12 +23,12 @@ These are done in PBS.
 ### Cyclic Voltammetry
   * Give the "output file" a useful name
   * Initial E (V): 0 vs Eoc
-  * Scan Limit 1 (V): -0.6  Eref
-  * Scan Limit 2 (V): 0.6 vs Eref
+  * _Scan Limit 1 (V): -0.6_ vs Eref
+  * _Scan Limit 2 (V): 0.6_ vs Eref
   * Final E (V): 0 vs Eoc
   * Scan Rate (mV/s): seems to work at 49.9999 (?)
   * Step Size (mV): 10
-  * Cycles (#): 3
+  * _Cycles (#): 3_
   * I/E Range Mode: Fixed
   * Max Current (mA): 0.005
   * IRComp: None
@@ -50,12 +50,12 @@ This can be done in two stages:
 1. **Cyclic Voltammetry**
   * Give the "output file" a useful name
   * Initial E (V): 0 vs Eoc
-  * Scan Limit 1 (V): -0.05 vs Eref
-  * Scan Limit 2 (V): 0.5 vs Eref
+  * _Scan Limit 1 (V): -0.05_ vs Eref
+  * _Scan Limit 2 (V): 0.5_ vs Eref
   * Final E (V): 0 vs Eoc
   * Scan Rate (mV/s): seems to work at 49.9999 (?)
   * Step Size (mV): 10
-  * Cycles (#): 50
+  * _Cycles (#): 50_
   * I/E Range Mode: Fixed
   * Max Current (mA): 0.005
   * IRComp: None
