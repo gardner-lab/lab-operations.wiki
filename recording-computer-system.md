@@ -92,3 +92,11 @@ If you try to run the script in `MATLAB_R2011`, it will crash. If you try to run
 eventually the script will run out of memory and crash. The safest way to run this script is to open
 the GUI interface to `MATLAB_R2009`, make sure your workspace is `/Volumes/raid1/recording`, and
 run the script (just type `rloop` into the command window).
+
+### Pulling data and chopping song segments
+
+We use common resources for pulling and chopping song segments. The following script requires also the repository `zftftb` and implements a simple file pulling procedure from the recording computer.
+[Screening code](https://github.com/gardner-lab/lab-operations/tree/master/utilities/Bird%20screening)
+To update the birds to be screen just edit the table in `birds_to_screen.mat` whose columns are the recording box number, the bird's name, and the recording start date. The code will remove all image and sound files created on the recording computer after that date. Screening results are saved in the following table: 
+
+[Available Males](https://docs.google.com/spreadsheets/d/1kTB7YswafIeyzCWfe7T3hbriTi3BTRHEF_IBrlXESyU/edit#gid=1103172191)
