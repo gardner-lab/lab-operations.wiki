@@ -1,5 +1,7 @@
 # Computers
 
+Every computer should have a primary owner in case something goes wrong. If you are running Windows pre-10, you should have a subscription to an antivirus package (a site-licensed one is available through BU IT: http://www.bumc.bu.edu/it/2012/01/25/free-mcafee-antivirus-software-for-bu/ ). Please list the expiration date of the subscription. I presume Windows 10 with Defender enabled is safe-ish, as is MacOS or Linux, as long as those are kept up to date?
+
 Owner | Name        | OS     | Version | Build / patch? | Antivirus ends | Room | Jack     | MAC address       |
 ------|-------------|--------|---------|----------------|----------------|------|----------|-------------------|
 Ben   | cylindrical | MacOS  | 10.12.1 |                |                | 424  | 488-099c | 00:3e:e1:c4:62:68 |
