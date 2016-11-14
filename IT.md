@@ -1,3 +1,10 @@
+# Computers
+
+Owner | Name        | OS     | Version | Security patch | Antivirus subscription ends | Room | Jack   | MAC address |
+------|-------------|--------|---------|----------------|-----------------------------|------|--------|-------------|
+Ben   | cylindrical | MacOS  | 10.6    |                |                             | 424  | 119-32 | aa:aa:aa |
+Ben   | nihilist    | Windows| 10      |                |                             | 424  | 119-32 |          |
+
 # Lab Network
 
 Here is a complete list of the gigabit ethernet jacks.  This lists the room number, and the jack number (printed label on the "top" of the jack).  Each jack has 4 ports.  "LL" is the lower left port in a jack, where the orientation is determined by the label (our jacks are all mounted sideways--the ethernet cables would normally emerge downward), and "LR" is the lower right port.
