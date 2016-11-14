@@ -1,9 +1,9 @@
 # Computers
 
-Owner | Name        | OS     | Version | Security patch | Antivirus subscription ends | Room | Jack   | MAC address |
-------|-------------|--------|---------|----------------|-----------------------------|------|--------|-------------|
-Ben   | cylindrical | MacOS  | 10.6    |                |                             | 424  | 119-32 | aa:aa:aa |
-Ben   | nihilist    | Windows| 10      |                |                             | 424  | 119-32 |          |
+Owner | Name        | OS     | Version | Build / patch? | Antivirus ends | Room | Jack     | MAC address       |
+------|-------------|--------|---------|----------------|----------------|------|----------|-------------------|
+Ben   | cylindrical | MacOS  | 10.12.1 |                |                | 424  | 488-099c | 00:3e:e1:c4:62:68 |
+Ben   | nihilist    | Windows| 10      |       1607     |                | 424  | 488-099c | 6c:0b:84:09:45:4e |
 
 # Lab Network
 
