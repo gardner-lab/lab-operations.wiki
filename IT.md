@@ -9,7 +9,7 @@ Ben   | nihilist    | Windows| 10      |       1607     |                | 424  
 
 # Lab Network
 
-Here is a complete list of the gigabit ethernet jacks.  This lists the room number, and the jack number (printed label on the "top" of the jack).  Each jack has 4 ports.  "LL" is the lower left port in a jack, where the orientation is determined by the label (our jacks are all mounted sideways--the ethernet cables would normally emerge downward), and "LR" is the lower right port.
+Here is a complete list of the gigabit ethernet jacks.  This lists the room number, and the jack number (printed label on the "top" of the jack).  Each jack has 4 ports.  "LL" is the lower left port in a jack, where the orientation is determined by the label (our jacks are all mounted sideways--the ethernet cables would normally emerge downward), and "LR" is the lower right port.  UL-UR-LL-LR are officially known as A-B-C-D respectively, but usually the letters are hidden.
 
 - 402 488-009-LL
 - 402 488-009-LR
