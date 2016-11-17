@@ -29,8 +29,8 @@ Below are relevant components that will be referred to throughout the instructio
 1. Ensure the large Spectra-Physics box under the air table is on. If it is off, turn on and give it several hours to power up and stabilize.
 2. Check the chiller to ensure it has sufficient water. It needs to be filled about once a month. The water level should be between the two horizontal lines (highlighted in the image above).
 2. Open the nitrogen tank. The nitrogen flow should be halfway (5) on the Spectra-Physics Model 3910 box.
-3. Power on the laser (by holding the white "laser power" button until "laser emission" flashes). Be sure to place the laser in use sign on the door.
-4. Slowly increase the laser power, by about 1W every 5-10 minutes until it reaches 5W.
+3. Power on the laser (by holding the white "laser power" button until "laser emission" turns on solid--about 5 seconds). Be sure to place the laser in use sign on the door.
+4. Make sure the shutter controller is in "Mode: Power". Slowly increase the laser power for P2 (?), by about 1W every 5-10 minutes until it reaches 5W.
 5. The National Instruments PXI box should already be on. If not, turn it on.
 6. Power on the the Sutter resonant controller, the Sutter manipulator controller, the Thorlabs shutter control, the Conoptics beam controller, the Thorlabs piezo controller, the Hamamatsu power supply (the yellow button **must** be off before powering on), and the two-photon mirror controller.
 7. Power on the computer. Be sure the NI box is on before the computer and remains on the whole time the computer is on. It will not be recognized if powered on after the computer.
