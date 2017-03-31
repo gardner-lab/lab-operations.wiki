@@ -13,6 +13,7 @@ If applicable:
 
 The training required for animal work includes:
 - [IACUC Orientation](http://www.bu.edu/orc/training/animal-care/iacuc-training/) - A one time orientation required before being added to an IAUCUC protocol. Annual refreshers are required each year afterwards. This course is taken online via RIMS. Once complete, you can be added to the IACUC protocol.
+- [Working with the IACUC](https://www.bu.edu/researchsupport/training-how-to/iacuc-training/) - Required before being added on to an IACUC protocol, and again every three years.
 - Anesthetic Gases (ANES001) - Training on the anesthetic gases use (Isoflurane). This course is taken online via RIMS. Note from Sanne: I have not taken this course, it might not be obligatory.
 - [Controlled Substances Basic Training](http://www.bu.edu/orc/training/environmental-health-safety/) - If you want permission to work with controlled substances (euthasol, ketamine, xylazine), you must complete the controlled substance training and be added to the controlled substance protocol. This can be taken online via RIMS.(Drugs like meloxicam and isoflurane are not controlled substances)
 - [BUASC New Research Orientation](http://www.bu.edu/orc/training/animal-care/buasc-training-course-sign-up/) - This is not a requirement for those only working with zebra finches. I am not sure if this is still required, but it is an in-person training session. You do not need to do a facility tour, as we do not use the shared animal facilities.
