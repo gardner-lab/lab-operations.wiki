@@ -29,3 +29,7 @@ Recommended dosage at 1mg/1ml is 40μl.
 |Dilution|0.01||
 |Diluted solution|0.005|mg/ml|
 |Amount in food|1.2|ml|
+
+# Lidocaine
+Stock is 2%.
+Dilute 10-20 times for 0.1-0.2%
